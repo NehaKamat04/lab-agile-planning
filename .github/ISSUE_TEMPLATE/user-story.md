@@ -7,17 +7,21 @@ assignees: ''
 
 ---
 
-**As a** [role]  
- **I need** [function]  
- **So that** [benefit]  
 
- ### Details and Assumptions
- * [document what you know]
+**As a** user
 
- ### Acceptance Criteria  
+**I need** a service that has a counter
 
- ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
- ```
+**So that** I can keep track of a count.
+
+### Details and Assumptions
+* The counter service should provide the current count value to the user.
+
+### Acceptance Criteria
+
+```gherkin
+Given the counter service is available
+When the user requests the current counter value
+Then the service should return the current count.
+```
+
